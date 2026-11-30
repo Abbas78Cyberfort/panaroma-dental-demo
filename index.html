@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#072726">
   <meta name="robots" content="noindex, nofollow">
   <meta name="description" content="Panorama Dental – din tandläkarpraktik i centrala Uppsala, Kungsgatan 47. Allmän tandvård, tandblekning, kronor, broar och implantat.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Panorama Dental | Uppsala">
   <meta property="og:description" content="Din tandläkarpraktik i centrala Uppsala – ett stenkast från centralstationen.">
   <title>Panorama Dental | Uppsala</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230d9488'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230d9488'/%3E%3Cstop offset='100%25' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -30,36 +30,48 @@
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   </svg>
 
-  <div class="demo-ribbon" data-i18n="demoRibbon">Konceptdemo – inte den officiella webbplatsen</div>
+  <div class="demo-ribbon">
+    <span class="ribbon-dot" aria-hidden="true"></span>
+    <span data-i18n="demoRibbon">Konceptdemo – inte den officiella webbplatsen</span>
+  </div>
 
   <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Panorama Dental">
-      <span class="brand-mark"><svg class="ico"><use href="#i-tooth"/></svg></span>
-      <span class="brand-name">Panorama <small>Dental · Uppsala</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <a href="#services" data-i18n="navServices">Tjänster</a>
-      <a href="#why" data-i18n="navWhy">Varför oss</a>
-      <a href="#faq" data-i18n="navFaq">Frågor</a>
-      <a href="#contact" data-i18n="navContact">Kontakt</a>
-      <div class="language">
-        <button class="language-button" aria-expanded="false" aria-haspopup="true" aria-label="Language">
-          <svg class="ico"><use href="#i-globe"/></svg><span class="lang-code">SV</span><svg class="ico chev"><use href="#i-down"/></svg>
-        </button>
-        <div class="language-menu">
-          <button data-lang="sv">Svenska</button><button data-lang="en">English</button>
-          <button data-lang="ar">العربية</button><button data-lang="es">Español</button>
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Panorama Dental">
+        <span class="brand-mark"><svg class="ico"><use href="#i-tooth"/></svg></span>
+        <span class="brand-name">Panorama <small>Dental · Uppsala</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <a href="#services" data-i18n="navServices">Tjänster</a>
+        <a href="#why" data-i18n="navWhy">Varför oss</a>
+        <a href="#faq" data-i18n="navFaq">Frågor</a>
+        <a href="#contact" data-i18n="navContact">Kontakt</a>
+        <div class="language">
+          <button class="language-button" aria-expanded="false" aria-haspopup="true" aria-label="Language">
+            <svg class="ico"><use href="#i-globe"/></svg><span class="lang-code">SV</span><svg class="ico chev"><use href="#i-down"/></svg>
+          </button>
+          <div class="language-menu">
+            <button data-lang="sv">Svenska</button><button data-lang="en">English</button>
+            <button data-lang="ar">العربية</button><button data-lang="es">Español</button>
+          </div>
         </div>
-      </div>
-      <a class="button button-primary nav-book" href="https://www.muntra.com/panorama-dental/c/7203?language=sv" target="_blank" rel="noopener" data-i18n="book">Boka nu</a>
-    </nav>
+        <a class="button button-primary nav-book" href="https://www.muntra.com/panorama-dental/c/7203?language=sv" target="_blank" rel="noopener">
+          <span data-i18n="book">Boka nu</span>
+          <svg class="ico"><use href="#i-arrow"/></svg>
+        </a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow" data-i18n="eyebrow">Tandläkare i centrala Uppsala</p>
+        <div class="eyebrow-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <p class="eyebrow" data-i18n="eyebrow">Tandläkare i centrala Uppsala</p>
+        </div>
         <h1 data-i18n="heroTitle">Din tandläkarpraktik <em>i centrala Uppsala.</em></h1>
         <p class="hero-text" data-i18n="heroText">Belägen på Kungsgatan 47 – ett stenkast från Uppsala centralstation.</p>
         <div class="hero-actions">
@@ -70,15 +82,36 @@
       <div class="hero-visual">
         <div class="frame">
           <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" alt="" width="1400" height="1000" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
+          <div class="floating-badge">
+            <span class="badge-icon"><svg class="ico"><use href="#i-clock"/></svg></span>
+            <div>
+              <small data-i18n="factHoursK">Telefontid</small>
+              <strong data-i18n="factHoursV">Mån–Sön 07–23</strong>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="facts reveal">
-      <div class="fact"><span class="fact-k" data-i18n="factHoursK">Telefontid</span><strong data-i18n="factHoursV">Mån–Sön 07–23</strong></div>
-      <div class="fact"><span class="fact-k" data-i18n="factLocK">Läge</span><strong data-i18n="factLocV">Kungsgatan 47</strong></div>
-      <div class="fact"><span class="fact-k" data-i18n="factEmK">Akut tandvård</span><strong data-i18n="factEmV">Ja – kontakta oss</strong></div>
-      <div class="fact"><span class="fact-k" data-i18n="factWkK">Helger</span><strong data-i18n="factWkV">Öppet</strong></div>
+    <section class="facts-wrap reveal">
+      <div class="facts">
+        <div class="fact">
+          <span class="fact-ico"><svg class="ico"><use href="#i-clock"/></svg></span>
+          <div><span class="fact-k" data-i18n="factHoursK">Telefontid</span><strong data-i18n="factHoursV">Mån–Sön 07–23</strong></div>
+        </div>
+        <div class="fact">
+          <span class="fact-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+          <div><span class="fact-k" data-i18n="factLocK">Läge</span><strong data-i18n="factLocV">Kungsgatan 47</strong></div>
+        </div>
+        <div class="fact">
+          <span class="fact-ico"><svg class="ico"><use href="#i-tooth"/></svg></span>
+          <div><span class="fact-k" data-i18n="factEmK">Akut tandvård</span><strong data-i18n="factEmV">Ja – kontakta oss</strong></div>
+        </div>
+        <div class="fact">
+          <span class="fact-ico"><svg class="ico"><use href="#i-phone"/></svg></span>
+          <div><span class="fact-k" data-i18n="factWkK">Helger</span><strong data-i18n="factWkV">Öppet</strong></div>
+        </div>
+      </div>
     </section>
 
     <section class="section services" id="services">
@@ -87,10 +120,38 @@
         <h2 data-i18n="servTitle">Tandvård för <em>hela familjen.</em></h2>
       </div>
       <ul class="service-list">
-        <li class="service reveal"><span class="service-n">01</span><h3 data-i18n="t1">Allmän tandvård</h3><p data-i18n="t1d">Professionell tandvård för hela familjen.</p></li>
-        <li class="service reveal"><span class="service-n">02</span><h3 data-i18n="t2">Tandblekning</h3><p data-i18n="t2d">Säker och effektiv tandblekning för ett strålande leende.</p></li>
-        <li class="service reveal"><span class="service-n">03</span><h3 data-i18n="t3">Kronor och broar</h3><p data-i18n="t3d">Högkvalitativa kronor och broar för stabilitet och funktion.</p></li>
-        <li class="service reveal"><span class="service-n">04</span><h3 data-i18n="t4">Implantat</h3><p data-i18n="t4d">Expertis i tandimplantat för långvariga lösningar.</p></li>
+        <li class="service reveal">
+          <div class="service-top">
+            <span class="service-n">01</span>
+            <span class="service-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
+          </div>
+          <h3 data-i18n="t1">Allmän tandvård</h3>
+          <p data-i18n="t1d">Professionell tandvård för hela familjen.</p>
+        </li>
+        <li class="service reveal" style="--d:.06s">
+          <div class="service-top">
+            <span class="service-n">02</span>
+            <span class="service-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
+          </div>
+          <h3 data-i18n="t2">Tandblekning</h3>
+          <p data-i18n="t2d">Säker och effektiv tandblekning för ett strålande leende.</p>
+        </li>
+        <li class="service reveal" style="--d:.12s">
+          <div class="service-top">
+            <span class="service-n">03</span>
+            <span class="service-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
+          </div>
+          <h3 data-i18n="t3">Kronor och broar</h3>
+          <p data-i18n="t3d">Högkvalitativa kronor och broar för stabilitet och funktion.</p>
+        </li>
+        <li class="service reveal" style="--d:.18s">
+          <div class="service-top">
+            <span class="service-n">04</span>
+            <span class="service-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
+          </div>
+          <h3 data-i18n="t4">Implantat</h3>
+          <p data-i18n="t4d">Expertis i tandimplantat för långvariga lösningar.</p>
+        </li>
       </ul>
     </section>
 
@@ -99,7 +160,7 @@
         <div class="about-img reveal">
           <img src="https://panoramadental.se/ws/media-library/0bebf442361a6f6a6db2cc9cd2901599/ingang.png" alt="" loading="lazy" onerror="this.parentElement.classList.add('noimg')">
         </div>
-        <div class="reveal" style="--d:.1s">
+        <div class="about-copy reveal" style="--d:.1s">
           <p class="label" data-i18n="aboutLabel">Om kliniken</p>
           <h2 data-i18n="aboutTitle">Bekväm och <em>modern miljö.</em></h2>
           <p data-i18n="aboutText">Panorama Dental är din lokala tandläkarpraktik i centrala Uppsala. Vi strävar efter att erbjuda högkvalitativ tandvård i en bekväm och modern miljö. Med våra generösa öppettider är vi alltid här för att ge dig den omsorg du förtjänar.</p>
@@ -113,10 +174,26 @@
         <h2 data-i18n="whyTitle">Förstklassig tandvård med fokus på <em>dina behov.</em></h2>
       </div>
       <div class="why-grid">
-        <div class="why-item reveal"><h3 data-i18n="w1">Centralt läge</h3><p data-i18n="w1d">Beläget på Kungsgatan 47, nära Uppsala centralstation.</p></div>
-        <div class="why-item reveal" style="--d:.06s"><h3 data-i18n="w2">Erfarna tandläkare</h3><p data-i18n="w2d">Vårt team består av kunniga och erfarna tandläkare.</p></div>
-        <div class="why-item reveal" style="--d:.12s"><h3 data-i18n="w3">Kundfokus</h3><p data-i18n="w3d">Vi lyssnar på dig och anpassar behandlingen efter dina behov.</p></div>
-        <div class="why-item reveal" style="--d:.18s"><h3 data-i18n="w4">Flexibla tider</h3><p data-i18n="w4d">Öppet på helger för din bekvämlighet.</p></div>
+        <div class="why-item reveal">
+          <span class="why-icon"><svg class="ico"><use href="#i-pin"/></svg></span>
+          <h3 data-i18n="w1">Centralt läge</h3>
+          <p data-i18n="w1d">Beläget på Kungsgatan 47, nära Uppsala centralstation.</p>
+        </div>
+        <div class="why-item reveal" style="--d:.06s">
+          <span class="why-icon"><svg class="ico"><use href="#i-tooth"/></svg></span>
+          <h3 data-i18n="w2">Erfarna tandläkare</h3>
+          <p data-i18n="w2d">Vårt team består av kunniga och erfarna tandläkare.</p>
+        </div>
+        <div class="why-item reveal" style="--d:.12s">
+          <span class="why-icon"><svg class="ico"><use href="#i-globe"/></svg></span>
+          <h3 data-i18n="w3">Kundfokus</h3>
+          <p data-i18n="w3d">Vi lyssnar på dig och anpassar behandlingen efter dina behov.</p>
+        </div>
+        <div class="why-item reveal" style="--d:.18s">
+          <span class="why-icon"><svg class="ico"><use href="#i-clock"/></svg></span>
+          <h3 data-i18n="w4">Flexibla tider</h3>
+          <p data-i18n="w4d">Öppet på helger för din bekvämlighet.</p>
+        </div>
       </div>
     </section>
 
@@ -127,16 +204,17 @@
           <h2 data-i18n="faqTitle">Svar på dina <em>frågor.</em></h2>
         </div>
         <div class="faq-list reveal" style="--d:.1s">
-          <details><summary><span data-i18n="q1">Hur bokar jag en tid hos Panorama Dental?</span><svg class="ico"><use href="#i-plus"/></svg></summary><p data-i18n="a1">Du kan boka tid online, genom att ringa oss eller skicka ett e-postmeddelande till info@panoramadental.se.</p></details>
-          <details><summary><span data-i18n="q2">Vilka öppettider har ni?</span><svg class="ico"><use href="#i-plus"/></svg></summary><p data-i18n="a2">Vi har telefontider från måndag till söndag, kl 07–23, för att hjälpa dig.</p></details>
-          <details><summary><span data-i18n="q3">Var ligger er praktik?</span><svg class="ico"><use href="#i-plus"/></svg></summary><p data-i18n="a3">Vi finns på Kungsgatan 47, ett stenkast från Uppsala centralstation, centralt beläget.</p></details>
-          <details><summary><span data-i18n="q4">Erbjuder ni akut tandvård?</span><svg class="ico"><use href="#i-plus"/></svg></summary><p data-i18n="a4">Ja, vi erbjuder akut tandvård. Kontakta oss för att boka tid vid akuta besvär.</p></details>
+          <details><summary><span data-i18n="q1">Hur bokar jag en tid hos Panorama Dental?</span><span class="faq-ico"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p data-i18n="a1">Du kan boka tid online, genom att ringa oss eller skicka ett e-postmeddelande till info@panoramadental.se.</p></details>
+          <details><summary><span data-i18n="q2">Vilka öppettider har ni?</span><span class="faq-ico"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p data-i18n="a2">Vi har telefontider från måndag till söndag, kl 07–23, för att hjälpa dig.</p></details>
+          <details><summary><span data-i18n="q3">Var ligger er praktik?</span><span class="faq-ico"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p data-i18n="a3">Vi finns på Kungsgatan 47, ett stenkast från Uppsala centralstation, centralt beläget.</p></details>
+          <details><summary><span data-i18n="q4">Erbjuder ni akut tandvård?</span><span class="faq-ico"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p data-i18n="a4">Ja, vi erbjuder akut tandvård. Kontakta oss för att boka tid vid akuta besvär.</p></details>
         </div>
       </div>
     </section>
 
     <section class="cta">
       <div class="cta-inner reveal">
+        <div class="cta-glow" aria-hidden="true"></div>
         <h2 data-i18n="ctaTitle">Boka din tid <em>idag.</em></h2>
         <p data-i18n="ctaText">Kontakta oss för att boka din tandläkartid hos Panorama Dental i centrala Uppsala. Välkommen!</p>
         <a class="button button-light" href="https://www.muntra.com/panorama-dental/c/7203?language=sv" target="_blank" rel="noopener"><span data-i18n="book">Boka nu</span><svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -149,10 +227,22 @@
           <p class="label reveal" data-i18n="contactLabel">Kontakt</p>
           <h2 class="reveal" data-i18n="contactTitle">Hitta till <em>kliniken.</em></h2>
           <ul class="contact-list reveal">
-            <li><svg class="ico"><use href="#i-pin"/></svg><div><small data-i18n="address">Adress</small><strong>Kungsgatan 47<br>753 21 Uppsala</strong></div></li>
-            <li><svg class="ico"><use href="#i-phone"/></svg><div><small data-i18n="phone">Telefon</small><a href="tel:+46790263220"><strong>079 026 32 20</strong></a></div></li>
-            <li><svg class="ico"><use href="#i-mail"/></svg><div><small>E-post</small><a href="mailto:info@panoramadental.se"><strong>info@panoramadental.se</strong></a></div></li>
-            <li><svg class="ico"><use href="#i-clock"/></svg><div><small data-i18n="hours">Telefontid</small><strong data-i18n="hoursValue">Mån–Sön kl 07–23</strong></div></li>
+            <li>
+              <span class="contact-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+              <div><small data-i18n="address">Adress</small><strong>Kungsgatan 47<br>753 21 Uppsala</strong></div>
+            </li>
+            <li>
+              <span class="contact-ico"><svg class="ico"><use href="#i-phone"/></svg></span>
+              <div><small data-i18n="phone">Telefon</small><a href="tel:+46790263220"><strong>079 026 32 20</strong></a></div>
+            </li>
+            <li>
+              <span class="contact-ico"><svg class="ico"><use href="#i-mail"/></svg></span>
+              <div><small>E-post</small><a href="mailto:info@panoramadental.se"><strong>info@panoramadental.se</strong></a></div>
+            </li>
+            <li>
+              <span class="contact-ico"><svg class="ico"><use href="#i-clock"/></svg></span>
+              <div><small data-i18n="hours">Telefontid</small><strong data-i18n="hoursValue">Mån–Sön kl 07–23</strong></div>
+            </li>
           </ul>
         </div>
         <a class="map-card reveal" style="--d:.1s" href="https://www.google.com/maps/search/?api=1&amp;query=Kungsgatan+47+Uppsala" target="_blank" rel="noopener" aria-label="Google Maps – Panorama Dental, Kungsgatan 47, Uppsala">
@@ -165,9 +255,11 @@
   </main>
 
   <footer>
-    <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg class="ico"><use href="#i-tooth"/></svg></span><span class="brand-name">Panorama <small>Dental · Uppsala</small></span></a>
-    <span class="footer-note" data-i18n="footerNote">Konceptdemo framtagen av Cyberfort IT</span>
-    <a class="to-top" href="#home"><span aria-hidden="true">↑</span> <span data-i18n="backTop">Till toppen</span></a>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg class="ico"><use href="#i-tooth"/></svg></span><span class="brand-name">Panorama <small>Dental · Uppsala</small></span></a>
+      <span class="footer-note" data-i18n="footerNote">Konceptdemo framtagen av Cyberfort IT</span>
+      <a class="to-top" href="#home"><span aria-hidden="true">↑</span> <span data-i18n="backTop">Till toppen</span></a>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
